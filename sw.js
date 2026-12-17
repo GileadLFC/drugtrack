@@ -1,6 +1,6 @@
 // Drug Track service worker – caches the app so it opens offline.
-const CACHE = 'drugtrack-0.2.0-mxrtu2cc';
-const ASSETS = ["./","./.nojekyll","./app-4BH2PJMW.js","./chunk-SQE76S5B.js","./config.js","./icon-192.png","./icon-512-maskable.png","./icon-512.png","./icon.svg","./index.html","./manifest.webmanifest","./styles.css"];
+const CACHE = 'drugtrack-0.2.0-mxrv6m13';
+const ASSETS = ["./","./.nojekyll","./app-2CF4PBG5.js","./chunk-SQE76S5B.js","./config.js","./icon-192.png","./icon-512-maskable.png","./icon-512.png","./icon.svg","./index.html","./manifest.webmanifest","./styles.css"];
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(ASSETS)).then(() => self.skipWaiting()));
 });

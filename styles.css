@@ -87,3 +87,6 @@ button.sync{border:0;color:#fff;font:inherit;font-size:13px;cursor:pointer}
 label.item{display:flex;gap:10px;align-items:center;margin-bottom:6px;color:var(--t)}
 label.item input{flex:0 0 auto}
 .item span .tag{display:inline-block;margin:2px 4px 0 0}
+a.tx{text-decoration:none;color:var(--t)}
+.rc h3{margin:.6em 0 .3em}
+.card.line{border-left:4px solid var(--g)}
