@@ -93,3 +93,4 @@ a.tx{text-decoration:none;color:var(--t)}
 .item a.plain{text-decoration:none;color:var(--t);display:block}
 .item .btn.small{width:auto;display:inline-block;margin:8px 0 0}
 .strow input{width:90px}
+.kv.sub{padding-left:16px;font-size:15px}.kv.sub b{font-weight:500}
