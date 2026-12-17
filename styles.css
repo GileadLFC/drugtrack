@@ -101,3 +101,5 @@ a.tx{text-decoration:none;color:var(--t)}
 [dir=rtl] th,[dir=rtl] td,[dir=rtl] .item,[dir=rtl] .btn.pick{text-align:right}
 [dir=rtl] .kv.sub{padding-left:0;padding-right:16px}
 [dir=rtl] .kv b{text-align:left}
+img.logo{display:block;max-width:160px;max-height:80px;margin:0 auto 6px}
+a.kv.plain{text-decoration:none;color:var(--t)}
