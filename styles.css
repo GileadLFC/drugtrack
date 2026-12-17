@@ -90,3 +90,6 @@ label.item input{flex:0 0 auto}
 a.tx{text-decoration:none;color:var(--t)}
 .rc h3{margin:.6em 0 .3em}
 .card.line{border-left:4px solid var(--g)}
+.item a.plain{text-decoration:none;color:var(--t);display:block}
+.item .btn.small{width:auto;display:inline-block;margin:8px 0 0}
+.strow input{width:90px}
